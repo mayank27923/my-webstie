@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Meridian Botanical — Luxury botanical skincare crafted with uncompromising standards. Fewer products, extraordinary results.">
+  <title>Meridian Botanical — Luxury Botanical Skincare</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement" id="announcement">
+  <p>Complimentary shipping on orders over $150 &nbsp;·&nbsp; <em>In Nature, Truth</em></p>
+    <button class="announcement-close" id="announcementClose" aria-label="Close announcement">&times;</button>
+  </div>
+
+  <!-- Navigation -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#hero" class="nav-logo">Meridian Botanical</a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#products" class="nav-link">Collection</a></li>
+        <li><a href="#benefits" class="nav-link">Philosophy</a></li>
+        <li><a href="#founder" class="nav-link">Our Story</a></li>
+        <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+        <li><a href="#faq" class="nav-link">FAQ</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="nav-icon" id="searchBtn" aria-label="Search products">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        </button>
+        <button class="nav-icon" id="wishlistBtn" aria-label="View wishlist">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span class="nav-badge" id="wishlistCount">0</span>
+        </button>
+        <button class="nav-icon" id="cartBtn" aria-label="View cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="nav-badge" id="cartCount">0</span>
+        </button>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="hero-media">
+        <img
+          src="https://images.unsplash.com/photo-1617897903246-3baf48d4e4e3?w=1920&q=80"
+          alt="Luxury botanical skincare serum with golden light"
+          class="hero-image"
+        >
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="hero-content container">
+        <p class="hero-eyebrow reveal">Est. 2014 · San Francisco</p>
+        <h1 class="hero-title reveal">The Art of<br><em>Fewer, Better</em></h1>
+        <p class="hero-subtitle reveal">Whole-plant botanical formulations of uncompromising purity. One ritual. Extraordinary skin.</p>
+        <div class="hero-cta reveal">
+          <a href="#products" class="btn btn-primary">Discover the Collection</a>
+          <a href="#founder" class="btn btn-ghost">Our Story</a>
+        </div>
+      </div>
+      <div class="hero-scroll">
+        <span>Scroll</span>
+        <div class="hero-scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Whole-Plant Infusion</span>
+        <span class="marquee-dot">◆</span>
+        <span>Clean · Conscious · Cruelty-Free</span>
+        <span class="marquee-dot">◆</span>
+        <span>22 Botanicals · Zero Fillers</span>
+        <span class="marquee-dot">◆</span>
+        <span>Sustainably Sourced</span>
+        <span class="marquee-dot">◆</span>
+        <span>Whole-Plant Infusion</span>
+        <span class="marquee-dot">◆</span>
+        <span>Clean · Conscious · Cruelty-Free</span>
+        <span class="marquee-dot">◆</span>
+        <span>22 Botanicals · Zero Fillers</span>
+        <span class="marquee-dot">◆</span>
+        <span>Sustainably Sourced</span>
+        <span class="marquee-dot">◆</span>
+      </div>
+    </div>
+
+    <!-- Products -->
+    <section class="section products" id="products">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">The Collection</p>
+          <h2 class="section-title">Three Essentials.<br>Infinite Radiance.</h2>
+          <p class="section-desc">Each formula replaces an entire shelf of products. Crafted over weeks, not hours — because extraordinary skin demands extraordinary care.</p>
+        </div>
+        <div class="products-grid" id="productsGrid"></div>
+        <div class="products-cta reveal">
+          <button type="button" class="btn btn-primary" id="bundleBtn">Shop the Complete Ritual — $485</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits -->
+    <section class="section benefits" id="benefits">
+      <div class="benefits-bg">
+        <img src="https://images.unsplash.com/photo-1596755389378-c31d21fd1273?w=1920&q=80" alt="" aria-hidden="true">
+      </div>
+      <div class="container">
+        <div class="benefits-layout">
+          <div class="benefits-intro reveal">
+            <p class="section-eyebrow section-eyebrow-light">Our Philosophy</p>
+            <h2 class="section-title section-title-light">Quality Without<br>Compromise</h2>
+            <p class="section-desc section-desc-light">Inspired by the exacting standards of fine winemaking, every Meridian formula is a testament to patience, purity, and purpose.</p>
+          </div>
+          <div class="benefits-grid">
+            <div class="benefit-card reveal">
+              <div class="benefit-icon">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <h3 class="benefit-title">Whole-Plant Purity</h3>
+              <p class="benefit-text">We use the entire plant — roots, stems, leaves, and flowers — never isolates or synthetics. Full-spectrum nutrition for full-spectrum results.</p>
+            </div>
+            <div class="benefit-card reveal">
+              <div class="benefit-icon">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              </div>
+              <h3 class="benefit-title">Three-Week Infusion</h3>
+              <p class="benefit-text">Our proprietary Phyto Radiance Infusion™ takes three weeks. It costs more and takes longer — because your skin deserves nothing less.</p>
+            </div>
+            <div class="benefit-card reveal">
+              <div class="benefit-icon">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M12 2a10 10 0 0 1 10 10c0 5.52-4.48 10-10 10S2 17.52 2 12 6.48 2 12 2z"/><path d="M12 6v6"/><path d="M8 10h8"/></svg>
+              </div>
+              <h3 class="benefit-title">Multi-Benefit Results</h3>
+              <p class="benefit-text">One product, countless benefits. Hydration, illumination, renewal, balance — replacing an entire shelf with a single, luxurious ritual.</p>
+            </div>
+            <div class="benefit-card reveal">
+              <div class="benefit-icon">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+              </div>
+              <h3 class="benefit-title">Sustainable Craft</h3>
+              <p class="benefit-text">Recyclable glass vessels, FSC-certified packaging, and ethically sourced ingredients. Beauty that honors the earth it comes from.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Founder -->
+    <section class="section founder" id="founder">
+      <div class="container">
+        <div class="founder-layout">
+          <div class="founder-image-wrap reveal">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800&q=80" alt="Elena Marchetti, Founder of Meridian Botanical" class="founder-image">
+            <div class="founder-image-accent"></div>
+          </div>
+          <div class="founder-content reveal">
+            <p class="section-eyebrow">Meet the Founder</p>
+            <h2 class="section-title">Elena Marchetti</h2>
+            <blockquote class="founder-quote">
+              "I grew up in my family's vineyard in Napa Valley, where I learned that the finest things in life cannot be rushed. When I couldn't find skincare that met those same standards, I created it."
+            </blockquote>
+            <p class="founder-text">After years of struggling with her own skin, Elena Marchetti drew upon her background in fine winemaking to develop formulations of unparalleled efficacy. What began as a personal quest in her kitchen became a global movement — proof that fewer, better products can transform not just skin, but the entire beauty industry.</p>
+            <p class="founder-text">Today, Meridian Botanical remains independently owned, meticulously crafted in small batches, and devoted to the belief that <em>In Nature, Truth</em>.</p>
+            <div class="founder-stats">
+              <div class="founder-stat">
+                <span class="founder-stat-num">10+</span>
+                <span class="founder-stat-label">Years of Craft</span>
+              </div>
+              <div class="founder-stat">
+                <span class="founder-stat-num">22</span>
+                <span class="founder-stat-label">Botanicals</span>
+              </div>
+              <div class="founder-stat">
+                <span class="founder-stat-num">2%</span>
+                <span class="founder-stat-label">Given to Charity</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ritual -->
+    <section class="section ritual">
+      <div class="container">
+        <div class="ritual-layout reveal">
+          <div class="ritual-content">
+            <p class="section-eyebrow">The Ritual</p>
+            <h2 class="section-title">Your Evening,<br>Reimagined</h2>
+            <ol class="ritual-steps">
+              <li>
+                <span class="ritual-step-num">01</span>
+                <div>
+                  <strong>Cleanse</strong>
+                  <p>Massage Active Renewal Cleanser onto damp skin. Rinse with warm water.</p>
+                </div>
+              </li>
+              <li>
+                <span class="ritual-step-num">02</span>
+                <div>
+                  <strong>Essence</strong>
+                  <p>Press Active Treatment Essence into face, neck, and décolletage with palms.</p>
+                </div>
+              </li>
+              <li>
+                <span class="ritual-step-num">03</span>
+                <div>
+                  <strong>Serum</strong>
+                  <p>Apply 5–6 drops of Active Botanical Serum. Inhale deeply. Transform.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+          <div class="ritual-image-wrap">
+            <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=900&q=80" alt="Evening skincare ritual" class="ritual-image">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section testimonials" id="testimonials">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Testimonials</p>
+          <h2 class="section-title">Loved by Those<br>Who Know Skin</h2>
+        </div>
+        <div class="testimonials-slider" id="testimonialsSlider">
+          <div class="testimonials-track" id="testimonialsTrack">
+
+            <div class="testimonial-card">
+              <div class="testimonial-stars" aria-label="5 stars">★★★★★</div>
+              <p class="testimonial-text">"I've tried everything — and I mean everything. This serum replaced twelve products on my vanity. My skin has never looked this luminous, this alive."</p>
+              <div class="testimonial-author">
+                <span class="testimonial-name">Sophia Laurent</span>
+                <span class="testimonial-role">Vogue Beauty Editor</span>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="testimonial-stars" aria-label="5 stars">★★★★★</div>
+              <p class="testimonial-text">"The texture, the scent, the results — it's unlike anything in clean beauty. Meridian Botanical set a new standard the industry is still trying to catch up to."</p>
+              <div class="testimonial-author">
+                <span class="testimonial-name">Dr. Amara Okonkwo</span>
+                <span class="testimonial-role">Board-Certified Dermatologist</span>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="testimonial-stars" aria-label="5 stars">★★★★★</div>
+              <p class="testimonial-text">"I was skeptical of the price until I saw my skin after two weeks. Pores refined, tone even, a glow I haven't had since my twenties. Worth every penny."</p>
+              <div class="testimonial-author">
+                <span class="testimonial-name">Isabelle Chen</span>
+                <span class="testimonial-role">Verified Customer</span>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="testimonial-stars" aria-label="5 stars">★★★★★</div>
+              <p class="testimonial-text">"As a makeup artist, I need skin that glows from within. Meridian is the only brand I recommend to every client walking into my chair."</p>
+              <div class="testimonial-author">
+                <span class="testimonial-name">James Whitfield</span>
+                <span class="testimonial-role">Celebrity Makeup Artist</span>
+              </div>
+            </div>
+
+          </div>
+          <div class="testimonials-controls">
+            <button class="testimonial-btn" id="testimonialPrev" aria-label="Previous testimonial">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <div class="testimonials-dots" id="testimonialsDots"></div>
+            <button class="testimonial-btn" id="testimonialNext" aria-label="Next testimonial">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq" id="faq">
+      <div class="container">
+        <div class="faq-layout">
+          <div class="faq-intro reveal">
+            <p class="section-eyebrow">FAQ</p>
+            <h2 class="section-title">Questions &<br>Answers</h2>
+            <p class="section-desc">Everything you need to know about our formulations, ritual, and philosophy.</p>
+            <a href="#contact" class="btn btn-outline">Still have questions?</a>
+          </div>
+          <div class="faq-list reveal" id="faqList">
+
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false">
+                <span>What makes Meridian Botanical different from other luxury skincare?</span>
+                <span class="faq-icon"></span>
+              </button>
+              <div class="faq-answer">
+                <p>Our proprietary three-week whole-plant Phyto Radiance Infusion™ delivers full-spectrum botanical nutrition that isolated ingredients simply cannot match. We formulate with the same uncompromising standards found in fine winemaking — sourcing the world's finest ingredients and refusing to cut corners at any stage.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false">
+                <span>How long will one bottle last?</span>
+                <span class="faq-icon"></span>
+              </button>
+              <div class="faq-answer">
+                <p>Used as directed (5–6 drops per application, twice daily), one bottle of Active Botanical Serum lasts approximately 60 days. The Treatment Essence lasts about 45 days, and the Cleanser approximately 90 days with daily use.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false">
+                <span>Is Meridian Botanical suitable for sensitive skin?</span>
+                <span class="faq-icon"></span>
+              </button>
+              <div class="faq-answer">
+                <p>Yes. Our formulas are free from synthetic fragrances, parabens, sulfates, and artificial fillers. However, as with any active botanical product, we recommend a patch test before full application. Many customers with sensitive skin report that Meridian is the only luxury brand their skin tolerates beautifully.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false">
+                <span>What is your return policy?</span>
+                <span class="faq-icon"></span>
+              </button>
+              <div class="faq-answer">
+                <p>We stand behind every drop. If you're not completely satisfied within 30 days of purchase, contact our concierge team for a full refund or exchange. We want you to love your ritual as much as we love creating it.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false">
+                <span>Do you ship internationally?</span>
+                <span class="faq-icon"></span>
+              </button>
+              <div class="faq-answer">
+                <p>We ship to over 40 countries worldwide. International orders may be subject to customs duties and taxes, which are the responsibility of the recipient. Complimentary shipping is available on domestic orders over $150.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false">
+                <span>Are your products cruelty-free and vegan?</span>
+                <span class="faq-icon"></span>
+              </button>
+              <div class="faq-answer">
+                <p>Meridian Botanical is certified cruelty-free and never tested on animals. Our formulas are predominantly vegan, with the exception of ethically sourced beeswax in our Cleanser. Full ingredient lists are available on each product page.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="section newsletter" id="newsletter">
+      <div class="newsletter-bg">
+        <img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=1920&q=80" alt="" aria-hidden="true">
+      </div>
+      <div class="container">
+        <div class="newsletter-content reveal">
+          <p class="section-eyebrow section-eyebrow-light">The Meridian Letter</p>
+          <h2 class="section-title section-title-light">Join Our Inner Circle</h2>
+          <p class="newsletter-desc">Receive early access to limited editions, botanical wisdom from our founder, and invitations to exclusive events.</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <div class="newsletter-input-wrap">
+              <input type="email" name="email" placeholder="Your email address" required class="newsletter-input" aria-label="Email address">
+              <button type="submit" class="btn btn-primary newsletter-btn">Subscribe</button>
+            </div>
+            <p class="newsletter-note">By subscribing, you agree to our Privacy Policy. Unsubscribe anytime.</p>
+          </form>
+          <div class="newsletter-success" id="newsletterSuccess" hidden>
+            <p>Welcome to the inner circle. Check your inbox for a gift from us.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-info reveal">
+            <p class="section-eyebrow">Contact</p>
+            <h2 class="section-title">We're Here<br>for You</h2>
+            <p class="section-desc">Our concierge team is available Monday through Friday, 9am–6pm PST. We typically respond within 24 hours.</p>
+            <ul class="contact-details">
+              <li>
+                <span class="contact-label">Email</span>
+                <a href="mailto:concierge@meridianbotanical.com">concierge@meridianbotanical.com</a>
+              </li>
+              <li>
+                <span class="contact-label">Phone</span>
+                <a href="tel:+14155550142">+1 (415) 555-0142</a>
+              </li>
+              <li>
+                <span class="contact-label">Studio</span>
+                <address>742 Evergreen Terrace, Suite 4<br>San Francisco, CA 94107</address>
+              </li>
+            </ul>
+            <div class="contact-social">
+              <a href="#" aria-label="Instagram">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              </a>
+              <a href="#" aria-label="Pinterest">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.84 3.44 8.87 8 9.8-.07-.74-.01-1.63.17-2.43.18-.74 1.17-4.97 1.17-4.97s-.3-.6-.3-1.48c0-1.39.81-2.42 1.84-2.42.87 0 1.29.65 1.29 1.43 0 .87-.55 2.18-.84 3.39-.24 1.01.51 1.84 1.52 1.84 1.82 0 3.22-1.92 3.22-4.69 0-2.45-1.76-4.16-4.28-4.16-2.91 0-4.62 2.17-4.62 4.41 0 .87.34 1.81.76 2.32a.3.3 0 0 1 .07.29l-.27 1.09c-.04.18-.13.22-.3.13-1.12-.52-1.82-2.15-1.82-3.47 0-2.82 2.05-5.41 5.91-5.41 3.1 0 5.51 2.21 5.51 5.16 0 3.08-1.94 5.56-4.64 5.56-.91 0-1.76-.47-2.05-1.04l-.56 2.14c-.2.78-.75 1.75-1.12 2.35.84.26 1.73.4 2.65.4 5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
+              </a>
+              <a href="#" aria-label="Facebook">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+              </a>
+            </div>
+          </div>
+          <form class="contact-form reveal" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName">First Name</label>
+                <input type="text" id="firstName" name="firstName" required>
+              </div>
+              <div class="form-group">
+                <label for="lastName">Last Name</label>
+                <input type="text" id="lastName" name="lastName" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <select id="subject" name="subject">
+                <option value="general">General Inquiry</option>
+                <option value="order">Order Support</option>
+                <option value="product">Product Question</option>
+                <option value="press">Press & Partnerships</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+            <div class="form-success" id="contactSuccess" hidden>
+              <p>Thank you. Our concierge team will be in touch within 24 hours.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#hero" class="footer-logo">Meridian Botanical</a>
+          <p class="footer-tagline"><em>In Nature, Truth</em></p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>Shop</h4>
+            <ul>
+              <li><a href="#products">Collection</a></li>
+              <li><a href="#" data-action="bundle">The Complete Ritual</a></li>
+              <li><a href="#products">Gift Sets</a></li>
+              <li><a href="#products">Refills</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>About</h4>
+            <ul>
+              <li><a href="#founder">Our Story</a></li>
+              <li><a href="#benefits">Philosophy</a></li>
+              <li><a href="#">Sustainability</a></li>
+              <li><a href="#">Press</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Support</h4>
+            <ul>
+              <li><a href="#faq">FAQ</a></li>
+              <li><a href="#contact">Contact</a></li>
+              <li><a href="#faq">Shipping</a></li>
+              <li><a href="#faq">Returns</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Meridian Botanical. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Accessibility</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Global Overlay -->
+  <div class="overlay" id="overlay" hidden></div>
+
+  <!-- Search Modal -->
+  <div class="modal search-modal" id="searchModal" role="dialog" aria-modal="true" aria-labelledby="searchTitle" hidden>
+    <div class="modal-inner search-modal-inner">
+      <button class="modal-close" data-close="searchModal" aria-label="Close search">&times;</button>
+      <h2 class="modal-title" id="searchTitle">Search Collection</h2>
+      <input type="search" class="search-input" id="searchInput" placeholder="Search products..." autocomplete="off">
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <!-- Product Detail Modal -->
+  <div class="modal product-modal" id="productModal" role="dialog" aria-modal="true" aria-labelledby="productModalTitle" hidden>
+    <div class="modal-inner product-modal-inner" id="productModalContent"></div>
+  </div>
+
+  <!-- Cart Drawer -->
+  <aside class="drawer cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle" hidden>
+    <div class="drawer-header">
+      <h2 class="drawer-title" id="cartTitle">Your Cart</h2>
+      <button class="modal-close" data-close="cartDrawer" aria-label="Close cart">&times;</button>
+    </div>
+    <div class="drawer-body" id="cartBody">
+      <div class="cart-empty" id="cartEmpty">
+        <p>Your cart is empty.</p>
+        <button type="button" class="btn btn-outline" data-close="cartDrawer" data-scroll="#products">Browse Collection</button>
+      </div>
+      <div class="cart-items" id="cartItems"></div>
+    </div>
+    <div class="drawer-footer" id="cartFooter" hidden>
+      <div class="cart-summary">
+        <div class="cart-summary-row"><span>Subtotal</span><span id="cartSubtotal">$0.00</span></div>
+        <div class="cart-summary-row"><span>Estimated Tax (8.5%)</span><span id="cartTax">$0.00</span></div>
+        <div class="cart-summary-row cart-summary-total"><span>Grand Total</span><span id="cartTotal">$0.00</span></div>
+      </div>
+      <button type="button" class="btn btn-primary btn-full" id="cartCheckoutBtn">Proceed to Checkout</button>
+      <button type="button" class="btn btn-text" id="clearCartBtn">Clear Cart</button>
+    </div>
+  </aside>
+
+  <!-- Wishlist Drawer -->
+  <aside class="drawer wishlist-drawer" id="wishlistDrawer" role="dialog" aria-modal="true" aria-labelledby="wishlistTitle" hidden>
+    <div class="drawer-header">
+      <h2 class="drawer-title" id="wishlistTitle">Wishlist</h2>
+      <button class="modal-close" data-close="wishlistDrawer" aria-label="Close wishlist">&times;</button>
+    </div>
+    <div class="drawer-body" id="wishlistBody">
+      <div class="wishlist-empty" id="wishlistEmpty">
+        <p>Save your favorites for later.</p>
+        <button type="button" class="btn btn-outline" data-close="wishlistDrawer" data-scroll="#products">Explore Products</button>
+      </div>
+      <div class="wishlist-items" id="wishlistItems"></div>
+    </div>
+  </aside>
+
+  <!-- Checkout Modal -->
+  <div class="modal checkout-modal" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle" hidden>
+    <div class="modal-inner checkout-modal-inner">
+      <button class="modal-close" data-close="checkoutModal" aria-label="Close checkout">&times;</button>
+      <div id="checkoutFormView">
+        <h2 class="modal-title" id="checkoutTitle">Secure Checkout</h2>
+        <p class="checkout-note">Demo checkout — no real payment will be processed.</p>
+        <div class="checkout-layout">
+          <form class="checkout-form" id="checkoutForm">
+            <h3 class="checkout-section-title">Shipping Details</h3>
+            <div class="form-group">
+              <label for="checkoutName">Full Name</label>
+              <input type="text" id="checkoutName" name="fullName" required>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="checkoutEmail">Email</label>
+                <input type="email" id="checkoutEmail" name="email" required>
+              </div>
+              <div class="form-group">
+                <label for="checkoutPhone">Phone Number</label>
+                <input type="tel" id="checkoutPhone" name="phone" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="checkoutAddress">Address</label>
+              <input type="text" id="checkoutAddress" name="address" required>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="checkoutCity">City</label>
+                <input type="text" id="checkoutCity" name="city" required>
+              </div>
+              <div class="form-group">
+                <label for="checkoutState">State</label>
+                <input type="text" id="checkoutState" name="state" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="checkoutPostal">Postal Code</label>
+                <input type="text" id="checkoutPostal" name="postalCode" required>
+              </div>
+              <div class="form-group">
+                <label for="checkoutCountry">Country</label>
+                <select id="checkoutCountry" name="country" required>
+                  <option value="US">United States</option>
+                  <option value="CA">Canada</option>
+                  <option value="UK">United Kingdom</option>
+                  <option value="IN">India</option>
+                  <option value="AU">Australia</option>
+                  <option value="OTHER">Other</option>
+                </select>
+              </div>
+            </div>
+            <h3 class="checkout-section-title">Payment Method</h3>
+            <div class="payment-options" id="paymentOptions">
+              <label class="payment-option"><input type="radio" name="payment" value="credit" checked><span>Credit Card</span></label>
+              <label class="payment-option"><input type="radio" name="payment" value="debit"><span>Debit Card</span></label>
+              <label class="payment-option"><input type="radio" name="payment" value="upi"><span>UPI</span></label>
+              <label class="payment-option"><input type="radio" name="payment" value="netbanking"><span>Net Banking</span></label>
+              <label class="payment-option"><input type="radio" name="payment" value="cod"><span>Cash on Delivery</span></label>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Place Order</button>
+          </form>
+          <div class="checkout-summary">
+            <h3 class="checkout-section-title">Order Summary</h3>
+            <div id="checkoutItems"></div>
+            <div class="checkout-totals">
+              <div class="cart-summary-row"><span>Subtotal</span><span id="checkoutSubtotal">$0.00</span></div>
+              <div class="cart-summary-row"><span>Estimated Tax</span><span id="checkoutTax">$0.00</span></div>
+              <div class="cart-summary-row cart-summary-total"><span>Total Amount</span><span id="checkoutTotal">$0.00</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="checkout-success" id="checkoutSuccess" hidden>
+        <div class="checkout-success-icon">✓</div>
+        <h2>Order Confirmed</h2>
+        <p>Thank you for your purchase. A confirmation email will be sent shortly.</p>
+        <p class="checkout-order-id" id="checkoutOrderId"></p>
+        <button type="button" class="btn btn-primary" data-close="checkoutModal">Continue Shopping</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
